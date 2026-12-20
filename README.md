@@ -1,59 +1,35 @@
-# Weather
+# Weather Analytics
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.0.0.
+An Angular 19 weather dashboard built in an Nx workspace. The project explores weather data, interactive visualizations and responsive frontend development.
 
-## Development server
+## Stack
 
-To start a local development server, run:
+- Angular 19 and TypeScript
+- Nx 21.2.1
+- npm
 
-```bash
-ng serve
-```
+## Run locally
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Clone the repository, install dependencies and run the existing package scripts:
 
-## Code scaffolding
+    npm ci
+    npm start
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Open the development server URL printed in the terminal.
 
-```bash
-ng generate component component-name
-```
+## Build and test
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+    npm run build
+    npm test
 
-```bash
-ng generate --help
-```
+The workspace includes application and end-to-end project directories. Review the Nx target configuration when selecting a specific application or test target.
 
-## Building
+## Repository layout
 
-To build the project run:
+- `src/` and `public/` — application and public assets
+- `angi/` and `angi-e2e/` — Nx application and end-to-end projects
+- `nx.json` and `project.json` — workspace/target configuration
 
-```bash
-ng build
-```
+## Project status
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Personal learning and portfolio project. Local startup and production deployment have not been revalidated during this documentation update.
